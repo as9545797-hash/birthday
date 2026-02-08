@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy Birthday My Love ❤️</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+
+<style>
+  
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #ff4d6d, #ffc371);
+  overflow-x: hidden;
+}
+
+/* PASSWORD SCREEN */
+#lock {
+  position: fixed;
+  inset: 0;
+  background: #ff4d6d;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  z-index: 9999;
+}
+
+input {
+  padding: 12px;
+  border-radius: 20px;
+  border: none;
+  margin: 10px;
+  text-align: center;
+}
+
+/* SLIDES */
+.slide {
+  min-height: 100vh;
+  padding: 60px 20px;
+  display: none;
+  text-align: center;
+  color: #fff;
+}
+
+.slide.active {
+  display: block;
+}
+
+.card {
+  background: rgba(255,255,255,0.92);
+  color: #333;
+  padding: 25px;
+  border-radius: 20px;
+  max-width: 900px;
+  margin: auto;
+  line-height: 1.9;
+  font-size: 1.1rem;
+}
+
+h1 { font-size: 3rem; }
+h2 { margin-bottom: 20px; }
+
+.heart {
+  font-size: 2.5rem;
+  animation: beat 1.2s infinite;
+}
+
+@keyframes beat {
+  0%,100% { transform: scale(1); }
+  50% { transform: scale(1.3); }
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px,1fr));
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.gallery img {
+  width: 100%;
+  border-radius: 15px;
+}
+
+.nav {
+  position: fixed;
+  bottom: 15px;
+  width: 100%;
+  text-align: center;
+}
+
+button {
+  padding: 12px 25px;
+  border-radius: 25px;
+  border: none;
+  background: #ff1e4d;
+  color: #fff;
+  font-size: 1rem;
+  margin: 5px;
+  cursor: pointer;
+}
+
+/* FLOATING HEARTS / EMOJIS */
+.floating {
+  position: fixed;
+  bottom: -10px;
+  animation: float 6s linear infinite;
+  font-size: 22px;
+}
+
+@keyframes float {
+  to {
+    transform: translateY(-110vh);
+    opacity: 0;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- 🔐 PASSWORD -->
+<div id="lock">
+  <h1>Only for my favorite person ❤️</h1>
+  <p>Enter password</p>
+  <input type="password" id="pass" placeholder="Hint: our love">
+  <button onclick="unlock()">Enter</button>
+</div>
+
+<!-- 🎵 MUSIC (optional, local MP3) -->
+<audio id="music" loop>
+  <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<!-- 🎂 SLIDE 1 -->
+<div class="slide active">
+  <h1>Happy Birthday My Love 🎂</h1>
+  <div class="heart">❤️</div>
+  <div class="card" id="typeText"></div>
+<img src="love1.jpg" class="slide-img">
+</div>
+
+
+<!-- ⏳ SLIDE 2 -->
+<div class="slide">
+  <h2>⏳ Us Since Day One</h2>
+  <div class="card">
+    It has been <strong><span id="days"></span></strong> days since you came into my life ❤️  
+    And every single day, I fall for you all over again without you days feel like incomplete and right now i can't imagine even a 1 day without you.
+  </div>
+
+<img src="hands.jpg" class="slide-img">
+</div>
+
+
+<!-- 📸 SLIDE 3 -->
+<div class="slide">
+  <h2>📸 Our Moments</h2>
+  <div class="card">
+    These are not just photos.  
+    These are memories where my heart felt safe where i enjoyed that moment with my whole heart these are moments where i actually felt your presence around me without meeting too.
+  </div>
+  <div class="gallery">
+    <img src="photo1.jpg">
+    <img src="photo2.jpg">
+    <img src="photo3.jpg">
+  </div>
+</div>
+
+<!-- 💬 SLIDE 4 -->
+<div class="slide">
+  <h2>💬 Our Fights</h2>
+  <div class="card">
+    We had fights.  
+    We misunderstood each other.  
+    Sometimes we were tired, angry, emotional.  
+    But even in our worst moments — I never stopped choosing you and whatver happens me and my heart wil always choose youu nishuuuu myyy loveee.
+  </div>
+<img src="hug.jpg" class="slide-img">
+</div>
+
+
+<!-- ❤️ SLIDE 5 -->
+<div class="slide">
+  <h2>❤️ Our Love</h2>
+  <div class="card">
+    Our love isn’t perfect — it’s real.  
+    It’s patience, effort, understanding, and choosing each other every day i know sometimes u mess up things really bad and sometimess i mess up but it's all about whatever happens we have to end up with each other everytime.
+  </div>
+
+<img src="love2.jpg" class="slide-img">
+</div>
+
+<!-- 🌸 SLIDE 6 -->
+<div class="slide">
+  <h2>🌸 How You Made Me Feel Special</h2>
+  <div class="card">
+    You made me feel heard.  
+    You made me feel important.  
+    You made me feel like I mattered — even on my worst days.
+    you really made me feel like i can be loved and i am really blessed that person like you loves me.
+  </div>
+
+<img src="care.jpg" class="slide-img">
+</div>
+
+
+<!-- ✨ SLIDE 7 -->
+<div class="slide">
+  <h2>✨ Things I Love About You</h2>
+  <div class="card">
+    • Your smile when you’re happy  
+    • The way you care  
+    • How you protect me emotionally  
+    • How you love me  
+    • the way u appreciate me  ❤️
+    • the way u do everything for me❤️
+     • most importantly i love youuu your existence is the most precious thing for me❤️
+
+  </div>
+
+<img src="smile.jpg" class="slide-img">
+</div>
+
+
+<!-- 💍 SLIDE 8 -->
+<div class="slide">
+  <h2>💍 Always You</h2>
+  <div class="card">
+    Happy Birthday, my love my nishuuu baby.  
+    i really love you alot you're the person who made me realise what is love.
+    not just you're birthday but i hope your each day goes very beautiful as you are and believe me you're the sweetest person i've ever met in my life
+    i really love the way you make me happy through some surprises,through your words,through your actions i won't be able to express it but deep down i really love that alot 
+    just wanna say words can't define how much you matter to me but really love u alot my love muaaaaahhhhhhh 
+     
+    <br><br>
+    this are some of the songs which i will dedicate for you as there is nothing who can completly define that how much you mean to me but still just a little glimpse  ❤️
+    <br><br>
+    <!-- ✅ WORKING SPOTIFY BUTTON -->
+    <a href="https://open.spotify.com/playlist/5aKTPZqvOB5mwOir2Nv7W4" target="_blank">
+      <button style="padding:12px 25px; border-radius:25px; border:none; background:#1DB954; color:white; font-size:1rem; cursor:pointer;">
+        🎧 Play Our Spotify Playlist
+      </button>
+    </a>
+  </div>
+
+<img src="forever.jpg" class="slide-img">
+</div>
+
+<!-- 😈 SLIDE 9 -->
+<div class="slide">
+  <h2>😈 Our Naughty Side</h2>
+  <div class="card">
+    Sometimes we get horny… 😉  
+    We tease each other, we end up saying the darkest things, and get a little naughty in private moments.  
+    I really love your hornier side the way you mention ufffff u don't know how badly u ruin me just waiting to get ruined badly by you in offline baby.  
+
+    <br><br>
+    Let’s play a little game just for us:
+    <button onclick="revealSecret()">Reveal Our Secret 😉</button>
+    
+    <!-- Secret message placeholder -->
+    <div id="secretMsg" style="margin-top:15px; font-weight:bold;"></div>
+  </div> <!-- End of card -->
+
+<img src="naughty.jpg" class="slide-img">
+</div>
+
+
+<!-- 🍽️ SLIDE 10 -->
+<div class="slide">
+  <h2>🍽️ My Favourite Food</h2>
+  <div class="card">
+    I wish I could feed you this myself 🤍  
+    Click to open your food surprise 😋
+
+    <br><br>
+    <button onclick="openFood()">Open Surprise 🍽️</button>
+
+    <div id="foodBox" style="display:none; margin-top:20px;">
+      <img src="waffle.jpg" style="max-width:100%; border-radius:15px;">
+      <p style="margin-top:10px; font-weight:bold;">For you, eat your kiki and oreo waffle i could've sended you offline but u didn't want so sending you online hehe🤍</p>
+    </div>
+  </div>
+</div>
+
+
+
+
+<!-- NAV -->
+<div class="nav">
+  <button onclick="prevSlide()">⬅</button>
+  <button onclick="toggleMusic()">🎵</button>
+  <button onclick="nextSlide()">➡</button>
+</div>
+
+<script>
+/* PASSWORD */
+function unlock() {
+  if (document.getElementById("pass").value === "bubu") {
+    document.getElementById("lock").style.display = "none";
+    document.getElementById("music").play();
+    typeWriter();
+    calculateDays();
+  } else {
+    alert("Wrong password 😜");
+  }
+}
+
+/* TYPEWRITER */
+const text = "Today is not just your birthday. It’s the day the person who changed my life was born and to whom i love the most may your birthday goes good as you're and may you achieve everything for which you're working really very hard my baccha❤️";
+let i = 0;
+function typeWriter() {
+  if (i < text.length) {
+    document.getElementById("typeText").innerHTML += text.charAt(i);
+    i++;
+    setTimeout(typeWriter, 60);
+  }
+}
+
+/* DAYS COUNTER */
+function calculateDays() {
+  const startDate = new Date("2025-05-09"); // change to your day of meeting
+  const today = new Date();
+  const diff = Math.floor((today - startDate) / (1000 * 60 * 60 * 24));
+  document.getElementById("days").innerText = diff;
+}
+
+/* SLIDES */
+let slides = document.querySelectorAll(".slide");
+let index = 0;
+function showSlide(i) {
+  slides.forEach(s => s.classList.remove("active"));
+  slides[i].classList.add("active");
+}
+function nextSlide() {
+  index = (index + 1) % slides.length;
+  showSlide(index);
+}
+function prevSlide() {
+  index = (index - 1 + slides.length) % slides.length;
+  showSlide(index);
+}
+
+/* MUSIC */
+function toggleMusic() {
+  let m = document.getElementById("music");
+  m.paused ? m.play() : m.pause();
+}
+
+/* FLOATING HEARTS */
+setInterval(() => {
+  let h = document.createElement("div");
+  h.className = "floating";
+  h.innerHTML = "❤️";
+  h.style.left = Math.random() * 100 + "vw";
+  document.body.appendChild(h);
+  setTimeout(() => h.remove(), 6000);
+}, 500);
+
+/* NAUGHTY SLIDE SECRET BUTTON */
+function revealSecret() {
+  const secrets = [
+    "You make me blush every single time 😳",
+    "when u mention where u gonna touch me it makes me wet and when u mention words like chikni,item,maal,etc.you don't know how badly i love all those from youuu afterall you have all the rights and you have seen me better than anyone 😏",
+    "deep down i wanna try the dirtiest fantasies with you and i really touch myself about thinking of youu i just don't express it but i really wanna get so fucked up badly by youu❤️",
+    "i really want you to do every possible thing with me and take the complete advantage of that 😉"
+    
+  
+  ];
+  const random = secrets[Math.floor(Math.random() * secrets.length)];
+  document.getElementById("secretMsg").innerText = random;
+}
+
+/* FLOATING NAUGHTY EMOJIS (ONLY ON SLIDE 9) */
+setInterval(() => {
+  if (slides[index].querySelector("h2")?.innerText.includes("Naughty")) {
+    let e = document.createElement("div");
+    e.className = "floating";
+    const emojis = ["😈","😉","🔥","💋"];
+    e.innerHTML = emojis[Math.floor(Math.random() * emojis.length)];
+    e.style.left = Math.random() * 100 + "vw";
+    document.body.appendChild(e);
+    setTimeout(() => e.remove(), 6000);
+  }
+}, 700);
+
+function openFood() {
+  document.getElementById("foodBox").style.display = "block";
+}
+
+
+</script>
+
+</body>
+</html>
+
